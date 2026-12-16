@@ -103,8 +103,8 @@ Questions are welcome in [Discussions](https://github.com/Delivery-Plus0/deliver
 <!-- CONTRIBUTORS:START -->
 | # | Contributor | Group | Role | Status | Last 30 days | All time | Focus |
 |---|---|---|---|---|---|---|---|
-| 1 | <a href="https://github.com/Yousefa7medmaher"><img src="https://github.com/Yousefa7medmaher.png?size=48" width="24" height="24" alt=""></a> [@Yousefa7medmaher](https://github.com/Yousefa7medmaher) | ⭐ Team | 🛠️ Builder | 🟢 Active | ██████████ 97 | 721 | `docs` `infra` `api-gateway` |
-| 2 | <a href="https://github.com/Boy-Offi9"><img src="https://github.com/Boy-Offi9.png?size=48" width="24" height="24" alt=""></a> [@Boy-Offi9](https://github.com/Boy-Offi9) | ⭐ Team | 🛠️ Builder | 🟢 Active | █░░░░░░░░░ 11 | 11 | `driver` `restaurant` `docs` |
+| 1 | <a href="https://github.com/Yousefa7medmaher"><img src="https://github.com/Yousefa7medmaher.png?size=48" width="24" height="24" alt=""></a> [@Yousefa7medmaher](https://github.com/Yousefa7medmaher) | ⭐ Team | 🛠️ Builder | 🟢 Active | ██████████ 99 | 723 | `docs` `infra` `api-gateway` |
+| 2 | <a href="https://github.com/Boy-Offi9"><img src="https://github.com/Boy-Offi9.png?size=48" width="24" height="24" alt=""></a> [@Boy-Offi9](https://github.com/Boy-Offi9) | ⭐ Team | 🛠️ Builder | 🟢 Active | ██░░░░░░░░ 21 | 21 | `delivery` `docs` `api-gateway` |
 | 3 | <a href="https://github.com/bernalalexis-try"><img src="https://github.com/bernalalexis-try.png?size=48" width="24" height="24" alt=""></a> [@bernalalexis-try](https://github.com/bernalalexis-try) | 🌍 Community | 🛠️ Builder | 🟡 Recent | █░░░░░░░░░ 5 | 15 | `docs` `ci` `infra` |
 | 4 | <a href="https://github.com/MohamedAhmed-SUT"><img src="https://github.com/MohamedAhmed-SUT.png?size=48" width="24" height="24" alt=""></a> [@MohamedAhmed-SUT](https://github.com/MohamedAhmed-SUT) | 🌍 Community | 🛠️ Builder | 🟡 Recent | ░░░░░░░░░░ 0 | 5 | `docs` `infra` `api-gateway` |
 | 5 | <a href="https://github.com/Bronyxx"><img src="https://github.com/Bronyxx.png?size=48" width="24" height="24" alt=""></a> [@Bronyxx](https://github.com/Bronyxx) | 🌍 Community | 🛠️ Builder | 🟡 Recent | ░░░░░░░░░░ 0 | 5 | `docs` `infra` `api-gateway` |
